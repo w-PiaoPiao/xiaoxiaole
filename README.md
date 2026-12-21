@@ -636,3 +636,11 @@ survival    11    25    40     mountainHeartx2 aegisWallx2 thornGuardx2 overflow
    让 Flutter 引擎构件走国内镜像。
 
 在正常网络环境下，第 1、2、3、5 条都可以省略。
+
+---
+
+## 许可证
+
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE License）](LICENSE) 发布，详见 [LICENSE](LICENSE)。
+
+Copyright (c) 2026 w-PiaoPiao
